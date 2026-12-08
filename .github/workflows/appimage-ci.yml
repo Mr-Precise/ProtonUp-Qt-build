@@ -1,9 +1,7 @@
 name: Build AppImage CI
 
 on:
-  push:
-    tags:
-    - '*'
+  workflow_dispatch:
 
 permissions:
   contents: write
